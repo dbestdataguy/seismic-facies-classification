@@ -1,0 +1,31 @@
+# Seismic Facies Classification — Python dependencies
+# Python 3.10
+# Install with: pip install -r requirements.txt
+
+# Core scientific stack
+numpy>=1.24,<2.0
+pandas>=2.0
+scipy>=1.11
+
+# Seismic file I/O
+segyio>=1.9
+
+# Visualisation
+matplotlib>=3.7
+seaborn>=0.12
+
+# Machine learning
+scikit-learn>=1.3
+joblib>=1.3
+
+# Deep learning (CPU)
+# For GPU: replace with tensorflow[and-cuda]>=2.13
+tensorflow>=2.13,<2.16
+
+# Utilities
+tqdm>=4.65
+h5py>=3.9
+
+# Jupyter
+jupyter>=1.0
+ipykernel>=6.25
